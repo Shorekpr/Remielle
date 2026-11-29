@@ -1,0 +1,46 @@
+@font-face {
+  font-family: "CuteFont";
+  src: url("fonts/Cute_Font.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  background-color: beige;
+  margin: 0;
+  font-family: "CuteFont", sans-serif;
+}
+
+h2 {
+  font-family: "CuteFont", sans-serif;
+}
+
+#change {
+  border: 3px solid #5c3a21;
+  border-radius: 18px;
+  padding: 6px;
+  background-color: #fffdf7;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  object-fit: cover;
+  cursor: pointer;
+}
+
+#change:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.center-screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  gap: 16px;
+}
+
+.player-box {
+  width: 100%;
+  max-width: 400px;
+}
