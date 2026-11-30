@@ -25,7 +25,7 @@ function resetToFirstImage() {
 
 function startCycle() {
   if (timerId !== null) return;
-  timerId = setInterval(showNextImage, 3000);
+  timerId = setInterval(showNextImage, 1000);
 }
 
 function stopCycle() {
